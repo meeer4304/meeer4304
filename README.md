@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" width="100%" height="20%"  alt="Banner">
+
 
 <img src="assets/header.svg" width="100%" alt="Ammar Mir, developer: bots, web projects and Windows tools">
 
